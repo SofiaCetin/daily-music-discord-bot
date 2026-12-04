@@ -297,4 +297,4 @@ gunicorn -w 2 -b 0.0.0.0:PORT app:app
 Le paramètre -w sert à indiquer le nombre de workers. 2 suffisent pour ce projet. Le paramètre -b sert à indiquer sur quel adresse IP et sur quel port écouter. Quant à la fin, nous indiquons à gunicorn sur quel module se baser(**app\.py**) et quel objet(app).
 
 </details>
-
+.
